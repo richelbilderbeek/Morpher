@@ -8,5 +8,4 @@ Morpher is one of [Richèl Bilderbeek's tools](https://richelbilderbeek.github.i
 
 ## Links
 
-- [Source code](https://github.com/richelbilderbeek/Morpher)
 - [Richèl Bilderbeek's tools](https://richelbilderbeek.github.io/tools/)
